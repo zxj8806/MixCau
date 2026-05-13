@@ -49,7 +49,7 @@ Please list *your* actual configuration if it differs.
 This anonymous repository contains the core source code for MCLatent and a
 minimal synthetic demonstration for review.
 
-The full real-data preprocessing scripts, processed benchmark metadata,
-complete benchmark configurations, saved predictions, and frozen evaluation
+The full data preprocessing scripts, processed benchmark metadata,
+complete benchmark configurations, saved predictions, and evaluation
 scripts will be released with the camera-ready version, as stated in the paper.
 
