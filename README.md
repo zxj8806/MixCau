@@ -46,5 +46,10 @@ Please list *your* actual configuration if it differs.
 
 # Notes
 
-* Feel free to report some inefficiencies in the code! (It's just initial version)
+This anonymous repository contains the core source code for MCLatent and a
+minimal synthetic demonstration for review.
+
+The full real-data preprocessing scripts, processed benchmark metadata,
+complete benchmark configurations, saved predictions, and frozen evaluation
+scripts will be released with the camera-ready version, as stated in the paper.
 
